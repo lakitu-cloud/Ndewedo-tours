@@ -179,7 +179,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
   const destination = destinations[params.slug];
   return {
-    title: `${destination?.name || 'Destination'} - Ndewedo Tours`,
+    title: `${destination?.name || 'Destination'} - Ndewedo Tours & Adventure`,
     description: destination?.description || '',
   };
 }

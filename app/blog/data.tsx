@@ -174,7 +174,7 @@ export const posts: BlogPost[] = [
         <p>
           Whether you dream of lounging on sun-drenched beaches, exploring centuries-old streets, or indulging in exotic flavors, Zanzibar offers the ultimate tropical escape. The island’s perfect blend of relaxation, history, and adventure makes it an ideal destination for honeymooners, families, and solo travelers alike.
         </p>
-        <p>Let Ndewedo Tours guide you on an unforgettable Zanzibar experience!</p>
+        <p>Let Ndewedo Tours & Adventure guide you on an unforgettable Zanzibar experience!</p>
       </>
     )
   },
@@ -235,7 +235,7 @@ export const posts: BlogPost[] = [
           <li>Mental Resilience: The climb is as much a mental challenge as a physical one. Stay positive and persistent!</li>
         </ul>
         <p>
-          Are you ready to take on the challenge and conquer the Roof of Africa? Let Ndewedo Tours guide you on this epic adventure! 🏔️🇹🇿
+          Are you ready to take on the challenge and conquer the Roof of Africa? Let Ndewedo Tours & Adventure guide you on this epic adventure! 🏔️🇹🇿
         </p>
       </>
     )

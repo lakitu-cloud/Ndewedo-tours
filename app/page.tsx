@@ -7,8 +7,8 @@ import TailorMadeSafariWizard from '@/components/TailorMadeSafariWizard';
 
 
 export const metadata: Metadata = {
-  title: 'Home - Ndewedo Tours | Safari & Adventure Tours in Tanzania',
-  description: 'Discover the magic of Tanzania with Ndewedo Tours. Offering wildlife safaris, Kilimanjaro trekking, cultural experiences, and volunteer opportunities.',
+  title: 'Home - Ndewedo Tours & Adventure | Safari & Adventure Tours in Tanzania',
+  description: 'Discover the magic of Tanzania with Ndewedo Tours & Adventure. Offering wildlife safaris, Kilimanjaro trekking, cultural experiences, and volunteer opportunities.',
 }
 
 export default function HomePage() {
@@ -265,7 +265,7 @@ export default function HomePage() {
         <div className="max-w-[1400px] mx-auto">
           <div className="text-center mb-12 md:mb-16">
             <h2 className="text-[32px] sm:text-[40px] md:text-[45px] text-[#333333] mb-4">
-              Why Choose <span className="text-[#1f751f]">Ndewedo Tours</span>
+              Why Choose <span className="text-[#1f751f]">Ndewedo Tours & Adventure</span>
             </h2>
             <div className="h-[5px] w-[100px] bg-[#686868] rounded-[30px] mx-auto" />
           </div>

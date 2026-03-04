@@ -5,7 +5,7 @@ import { ImageWithFallback } from '@/components/figma/ImageWithFallback'
 import { posts } from './data'
 
 export const metadata: Metadata = {
-  title: 'Blog - Ndewedo Tours | Tanzania Travel Tips & Stories',
+  title: 'Blog - Ndewedo Tours & Adventure | Tanzania Travel Tips & Stories',
   description: 'Read our latest articles about Tanzania travel, wildlife, culture, and adventure tips.',
 }
 

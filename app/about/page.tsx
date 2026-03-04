@@ -3,15 +3,15 @@ import { Users, Award, Globe, Heart } from 'lucide-react'
 import { HeroSection } from '@/components/HeroSection'
 
 export const metadata: Metadata = {
-  title: 'About Us - Ndewedo Tours | Your Trusted Tanzania Safari Partner',
-  description: 'Learn about Ndewedo Tours, your premier Tanzania safari and adventure travel company with over 15 years of experience in creating unforgettable African journeys.',
+  title: 'About Us - Ndewedo Tours & Adventure| Your Trusted Tanzania Safari Partner',
+  description: 'Learn about Ndewedo Tours & Adventure, your premier Tanzania safari and adventure travel company with over 15 years of experience in creating unforgettable African journeys.',
 }
 
 export default function AboutPage() {
   return (
     <div className="w-full">
       <HeroSection 
-        title="About Ndewedo Tours"
+        title="About Ndewedo Tours & Adventure"
         description="Your trusted partner for authentic Tanzanian adventures and cultural experiences"
         image="https://images.unsplash.com/photo-1547471080-7541e8856987?q=80&w=2070&auto=format&fit=crop"
         ctaText="Contact Us"
@@ -29,7 +29,7 @@ export default function AboutPage() {
               <div className="h-[5px] w-[100px] bg-[#686868] rounded-[30px] mb-6" />
               <div className="text-[18px] text-[#686868] leading-[28.8px] space-y-4">
                 <p>
-                  Ndewedo Tours was founded with a simple mission: to share the incredible beauty and rich culture of Tanzania with the world. With over 15 years of experience, we have become one of the most trusted names in Tanzanian tourism.
+                  Ndewedo Tours & Adventure was founded with a simple mission: to share the incredible beauty and rich culture of Tanzania with the world. With over 15 years of experience, we have become one of the most trusted names in Tanzanian tourism.
                 </p>
                 <p>
                   Our journey began with a passion for wildlife conservation and cultural preservation. Today, we're proud to offer authentic experiences that benefit local communities while providing our guests with memories that last a lifetime.

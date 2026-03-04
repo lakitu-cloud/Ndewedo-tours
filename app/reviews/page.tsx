@@ -3,8 +3,8 @@ import { Star } from 'lucide-react'
 import { HeroSection } from '@/components/HeroSection'
 
 export const metadata: Metadata = {
-  title: 'Client Reviews - Ndewedo Tours | Testimonials',
-  description: 'Read what our clients say about their Tanzania adventures with Ndewedo Tours.',
+  title: 'Client Reviews - Ndewedo Tours & Adventure | Testimonials',
+  description: 'Read what our clients say about their Tanzania adventures with Ndewedo Tours & Adventure.',
 }
 
 export default function ReviewsPage() {
@@ -90,7 +90,7 @@ export default function ReviewsPage() {
               Ready to Create Your Own <span className="text-[#1f751f]">Amazing Story</span>?
             </h2>
             <p className="text-[18px] text-[#686868] mb-8 max-w-[600px] mx-auto">
-              Join hundreds of satisfied travelers who have experienced Tanzania with Ndewedo Tours
+              Join hundreds of satisfied travelers who have experienced Tanzania with Ndewedo Tours & Adventure
             </p>
             <a 
               href="/contact"

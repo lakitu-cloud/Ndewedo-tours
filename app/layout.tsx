@@ -14,13 +14,13 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  title: 'Ndewedo Tours - Safari, Trekking & Cultural Tours in Tanzania',
-  description: 'Experience authentic Tanzania with Ndewedo Tours. Specializing in wildlife safaris, Kilimanjaro treks, cultural tours, and unforgettable African adventures.',
+  title: 'Ndewedo Tours & Adventure - Safari, Trekking & Cultural Tours in Tanzania',
+  description: 'Experience authentic Tanzania with Ndewedo Tours & Adventure. Specializing in wildlife safaris, Kilimanjaro treks, cultural tours, and unforgettable African adventures.',
   keywords: 'Tanzania safari, Kilimanjaro trekking, cultural tours, Maasai tribe, African wildlife, safari tours, Tanzania travel, Arusha tours',
-  authors: [{ name: 'Ndewedo Tours' }],
+  authors: [{ name: 'Ndewedo Tours & Adventure' }],
   openGraph: {
-    title: 'Ndewedo Tours - Safari, Trekking & Cultural Tours in Tanzania',
-    description: 'Experience authentic Tanzania with Ndewedo Tours',
+    title: 'Ndewedo Tours & Adventure - Safari, Trekking & Cultural Tours in Tanzania',
+    description: 'Experience authentic Tanzania with Ndewedo Tours & Adventure',
     type: 'website',
     locale: 'en_US',
   },

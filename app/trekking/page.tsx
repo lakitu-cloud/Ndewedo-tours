@@ -4,7 +4,7 @@ import { Mountain, ArrowRight } from 'lucide-react'
 import { HeroSection } from '@/components/HeroSection'
 
 export const metadata: Metadata = {
-  title: 'Kilimanjaro Trekking - Ndewedo Tours | Climb Africa\'s Highest Peak',
+  title: 'Kilimanjaro Trekking - Ndewedo Tours & Adventure | Climb Africa\'s Highest Peak',
   description: 'Climb Mount Kilimanjaro with experienced guides. Multiple routes available including Machame, Marangu, Lemosho, and Rongai routes.',
 }
 

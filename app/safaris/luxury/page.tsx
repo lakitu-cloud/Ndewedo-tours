@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { HeroSection } from '@/components/HeroSection'
 
 export const metadata: Metadata = {
-  title: 'Luxury Safaris - Ndewedo Tours',
+  title: 'Luxury Safaris - Ndewedo Tours & Adventure',
   description: 'Experience Tanzania in ultimate luxury with our premium safari packages.',
 }
 

@@ -11,7 +11,7 @@ import PackageSubNav from '@/components/PackageSubNav'
 import ItineraryAccordion from '@/components/ItineraryAccordion'
 
 export const metadata: Metadata = {
-  title: '5-Day Serengeti & Ngorongoro Safari - Ndewedo Tours',
+  title: '5-Day Serengeti & Ngorongoro Safari - Ndewedo Tours & Adventure',
   description: 'Experience the ultimate 5-day safari adventure through Serengeti and Ngorongoro Crater. Witness the Big Five and the Great Migration with expert guides.',
 }
 

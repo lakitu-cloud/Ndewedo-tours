@@ -4,7 +4,7 @@ import { Camera, Binoculars, Star, ArrowRight } from 'lucide-react'
 import { HeroSection } from '@/components/HeroSection'
 
 export const metadata: Metadata = {
-  title: 'Safari Tours - Ndewedo Tours | Tanzania Wildlife Safaris',
+  title: 'Safari Tours - Ndewedo Tours & Adventure | Tanzania Wildlife Safaris',
   description: 'Experience unforgettable wildlife safaris in Tanzania. Visit Serengeti, Ngorongoro Crater, Tarangire, and more with expert guides.',
 }
 

@@ -4,9 +4,11 @@ import { useState } from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ImageWithFallback } from '@/components/figma/ImageWithFallback';
-import { 
-  Clock, Users, MapPin, Calendar, Check, Star, 
-  ChevronRight, Mail, Phone, Camera, Tent, Utensils
+import {
+  Clock, Users, MapPin, Calendar, Check, Star,
+  ChevronRight, Mail, Phone, Camera, Tent, Utensils,
+  Heart,
+  Share2
 } from 'lucide-react';
 import { HeroSection } from '@/components/HeroSection';
 import BookingModal from '@/components/BookingModal';
@@ -16,6 +18,7 @@ const safariPackages = [
     id: 'serengeti-5-day',
     title: '5-Day Serengeti & Ngorongoro Safari',
     duration: '5 Days / 4 Nights',
+    destinations: 'Arusha – Tarangire National Park – Serengeti National Park – Ngorongoro Conservation Area',
     price: '$2,450',
     rating: 4.9,
     reviews: 127,
@@ -33,6 +36,7 @@ const safariPackages = [
     id: 'northern-circuit-7-day',
     title: '7-Day Northern Circuit Safari',
     duration: '7 Days / 6 Nights',
+    destinations: 'Arusha – Tarangire National Park – Serengeti National Park – Ngorongoro Conservation Area',
     price: '$3,280',
     rating: 5.0,
     reviews: 89,
@@ -49,6 +53,7 @@ const safariPackages = [
   {
     id: 'budget-safari-4-day',
     title: '4-Day Budget Safari Adventure',
+    destinations: 'Arusha – Tarangire National Park – Serengeti National Park – Ngorongoro Conservation Area',
     duration: '4 Days / 3 Nights',
     price: '$1,650',
     rating: 4.7,
@@ -67,9 +72,9 @@ const safariPackages = [
 
 export default function WildlifeSafariPage() {
   const [isBookingOpen, setBookingOpen] = useState(false);
-  const [selectedPackage, setSelectedPackage] = useState<{name: string, amount: string} | null>(null);
+  const [selectedPackage, setSelectedPackage] = useState<{ name: string, amount: string } | null>(null);
 
-  const handleBookingOpen = (safariPackage: {name: string, amount: string}) => {
+  const handleBookingOpen = (safariPackage: { name: string, amount: string }) => {
     setSelectedPackage(safariPackage);
     setBookingOpen(true);
   };
@@ -98,84 +103,175 @@ export default function WildlifeSafariPage() {
                 Carefully crafted safari experiences designed to showcase the best of Tanzania's wildlife
               </p>
             </div>
+            <div className="min-h-screen"> {/* Light background for contrast, optional */}
+              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+                <div className="flex flex-col md:flex-row gap-6 lg:gap-8">
+                  {/* Filter Sidebar - Small, vertical on left for desktop, top for mobile */}
+                  <aside className="w-full md:w-64 flex-shrink-0 bg-white rounded-lg p-6 border border-gray-200 shadow-sm">
+                    <h3 className="text-lg font-semibold text-gray-900 mb-4">Filters</h3>
 
-            <div className="space-y-8 md:space-y-12">
-              {safariPackages.map((pkg, index) => (
-                <div 
-                  key={pkg.id}
-                  className="bg-white rounded-[20px] shadow-lg overflow-hidden hover:shadow-xl transition-shadow border border-gray-100"
-                >
-                  <div className="grid md:grid-cols-2 gap-0">
-                    {/* Image Section */}
-                    <div className="relative h-[300px] md:h-auto">
-                      <ImageWithFallback 
-                        src={pkg.image}
-                        alt={pkg.title}
-                        className="w-full h-full object-cover"
-                      />
-                      <div className="absolute top-4 left-4 bg-white px-4 py-2 rounded-full shadow-md">
-                        <span className="text-[#1f751f]">{pkg.duration}</span>
+                    {/* Duration Filter */}
+                    <div className="mb-6">
+                      <h4 className="text-sm font-medium text-gray-700 mb-2">Duration</h4>
+                      <div className="space-y-2">
+                        <label className="flex items-center gap-2 text-sm text-gray-600">
+                          <input type="checkbox" className="h-4 w-4 text-green-600 border-gray-300 rounded" />
+                          3-5 Days
+                        </label>
+                        <label className="flex items-center gap-2 text-sm text-gray-600">
+                          <input type="checkbox" className="h-4 w-4 text-green-600 border-gray-300 rounded" checked />
+                          6-8 Days
+                        </label>
+                        <label className="flex items-center gap-2 text-sm text-gray-600">
+                          <input type="checkbox" className="h-4 w-4 text-green-600 border-gray-300 rounded" />
+                          9+ Days
+                        </label>
                       </div>
-                      <div className="absolute top-4 right-4 bg-white px-4 py-2 rounded-full shadow-md flex items-center gap-2">
-                        <Star className="w-5 h-5 fill-[#fbbf24] text-[#fbbf24]" />
-                        <span>{pkg.rating}</span>
-                        <span className="text-gray-500 text-[14px]">({pkg.reviews})</span>
+                    </div>
+
+                    {/* Price Range Filter */}
+                    <div className="mb-6">
+                      <h4 className="text-sm font-medium text-gray-700 mb-2">Price per Person</h4>
+                      <div className="space-y-2">
+                        <label className="flex items-center gap-2 text-sm text-gray-600">
+                          <input type="checkbox" className="h-4 w-4 text-green-600 border-gray-300 rounded" />
+                          Under $1,000
+                        </label>
+                        <label className="flex items-center gap-2 text-sm text-gray-600">
+                          <input type="checkbox" className="h-4 w-4 text-green-600 border-gray-300 rounded" />
+                          $1,000 - $2,000
+                        </label>
+                        <label className="flex items-center gap-2 text-sm text-gray-600">
+                          <input type="checkbox" className="h-4 w-4 text-green-600 border-gray-300 rounded" />
+                          Over $2,000
+                        </label>
                       </div>
                     </div>
 
-                    {/* Content Section */}
-                    <div className="p-6 md:p-8 flex flex-col justify-between">
-                      <div>
-                        <h3 className="text-[24px] sm:text-[28px] text-[#333333] mb-3">
-                          {pkg.title}
-                        </h3>
-                        <p className="text-[16px] text-[#686868] mb-6 leading-[26px]">
-                          {pkg.description}
-                        </p>
-
-                        {/* Highlights */}
-                        <div className="mb-6">
-                          <h4 className="text-[18px] text-[#333333] mb-3">Tour Highlights:</h4>
-                          <ul className="space-y-2">
-                            {pkg.highlights.map((highlight, i) => (
-                              <li key={i} className="flex items-start gap-2">
-                                <Check className="w-5 h-5 text-[#1f751f] mt-0.5 flex-shrink-0" />
-                                <span className="text-[15px] text-[#686868]">{highlight}</span>
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-                      </div>
-
-                      {/* Price and CTA */}
-                      <div className="border-t border-gray-200 pt-6 mt-6">
-                        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-                          <div>
-                            <div className="text-[14px] text-[#686868] mb-1">Starting from</div>
-                            <div className="text-[32px] text-[#1f751f]">{pkg.price}</div>
-                            <div className="text-[13px] text-[#686868]">per person</div>
-                          </div>
-                          <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
-                            <button
-                              onClick={() => handleBookingOpen({name: pkg.title, amount: pkg.price})}
-                              className="bg-[#1f751f] text-white px-6 py-3 rounded-[50px] hover:bg-[#0f440f] transition-colors inline-flex items-center justify-center gap-2"
-                            >
-                              Book Now <ChevronRight size={18} />
-                            </button>
-                            <button
-                              onClick={() => handleBookingOpen({name: pkg.title, amount: pkg.price})}
-                              className="border border-[#1f751f] text-[#1f751f] px-6 py-3 rounded-[50px] hover:bg-[#1f751f] hover:text-white transition-colors inline-flex items-center justify-center gap-2"
-                            >
-                              Inquire
-                            </button>
-                          </div>
-                        </div>
+                    {/* Destinations Filter */}
+                    <div className="mb-6">
+                      <h4 className="text-sm font-medium text-gray-700 mb-2">Destinations</h4>
+                      <div className="space-y-2">
+                        <label className="flex items-center gap-2 text-sm text-gray-600">
+                          <input type="checkbox" className="h-4 w-4 text-green-600 border-gray-300 rounded" checked />
+                          Serengeti
+                        </label>
+                        <label className="flex items-center gap-2 text-sm text-gray-600">
+                          <input type="checkbox" className="h-4 w-4 text-green-600 border-gray-300 rounded" />
+                          Ngorongoro
+                        </label>
+                        <label className="flex items-center gap-2 text-sm text-gray-600">
+                          <input type="checkbox" className="h-4 w-4 text-green-600 border-gray-300 rounded" />
+                          Tarangire
+                        </label>
+                        <label className="flex items-center gap-2 text-sm text-gray-600">
+                          <input type="checkbox" className="h-4 w-4 text-green-600 border-gray-300 rounded" />
+                          Arusha
+                        </label>
                       </div>
                     </div>
+
+                    {/* Other Filters - Add more as needed (e.g., Group Type, Inclusions) */}
+                    <div>
+                      <h4 className="text-sm font-medium text-gray-700 mb-2">Tour Type</h4>
+                      <div className="space-y-2">
+                        <label className="flex items-center gap-2 text-sm text-gray-600">
+                          <input type="checkbox" className="h-4 w-4 text-green-600 border-gray-300 rounded" />
+                          Private
+                        </label>
+                        <label className="flex items-center gap-2 text-sm text-gray-600">
+                          <input type="checkbox" className="h-4 w-4 text-green-600 border-gray-300 rounded" />
+                          Group
+                        </label>
+                        <label className="flex items-center gap-2 text-sm text-gray-600">
+                          <input type="checkbox" className="h-4 w-4 text-green-600 border-gray-300 rounded" checked />
+                          Luxury
+                        </label>
+                      </div>
+                    </div>
+
+                    {/* Apply Button */}
+                    <button className="mt-6 w-full bg-green-600 text-white py-2 rounded-lg text-sm font-medium hover:bg-green-700 transition-colors">
+                      Apply Filters
+                    </button>
+                  </aside>
+
+                  {/* Cards Section */}
+                  <div className="flex-1 space-y-4">
+                    {safariPackages.map((pkg) => (
+                      <div
+                        key={pkg.id}
+                        className="bg-white rounded-lg border border-gray-200 shadow-sm hover:shadow-md transition-shadow overflow-hidden"
+                      >
+                        <div className="flex flex-col sm:flex-row">
+                          {/* Image - Small, with padding so it doesn't touch walls */}
+                          <div className="relative flex-shrink-0 w-full sm:w-48 h-32 sm:h-auto p-3 sm:p-0">
+                            <img
+                              src={pkg.image}
+                              alt={pkg.title}
+                              className="w-full h-full object-cover rounded-lg sm:rounded-none sm:rounded-l-xl"
+                            />
+                            {/* Duration Badge - Top-left, like a label */}
+                            <div className="absolute top-5 left-5 bg-white/90 px-2 py-1 rounded-md text-xs font-medium text-gray-800 shadow-sm">
+                              {pkg.duration}
+                            </div>
+                          </div>
+
+                          {/* Content */}
+                          <div className="flex-1 p-4 sm:p-5 flex flex-col justify-between">
+                            <div>
+                              <Link 
+                                href="/safaris/wildlife/packages">
+                                <h3 className="text-lg font-semibold text-gray-900 mb-1 line-clamp-1">
+                                {pkg.title}
+                              </h3>
+                              </Link>
+                          
+                              {/* <p className="text-sm text-gray-600 mb-2 line-clamp-2">
+                                {pkg.destinations}
+                              </p> */}
+                              <p className="text-xs text-gray-500 mb-4 line-clamp-2">
+                                {pkg.description}
+                              </p>
+                            </div>
+
+                            {/* Price Section - Mimicking Kayak's stacked deals with lines */}
+                            <div className="border-t border-gray-200 pt-3 mt-3">
+                              <div className="space-y-2 text-sm">
+                                {/* Best/Featured Price - Bold */}
+                                <div className="flex justify-between items-center font-medium">
+                                  <span className="text-gray-700">Duration</span>
+                                  <span className="text-gray-900">{pkg.duration}</span>
+                                </div>
+                            
+                               
+                              </div>
+                            </div>
+                          </div>
+
+                          {/* CTA - Right-aligned on desktop */}
+                          <div className="p-4 sm:p-5 border-t sm:border-t-0 sm:border-l border-gray-200  items-center space-y-8 justify-center">
+                            <div className='mt-12 px-6 font-bold text-xl'>
+                              {pkg.price}
+                            </div>
+                            <button
+                              onClick={() => handleBookingOpen({ name: pkg.title, amount: pkg.price })}
+                              className="bg-green-500 hover:bg-green-600 text-white font-medium px-6 py-2.5 rounded-lg text-sm transition-colors w-full sm:w-auto"
+                            >
+                              View Deal
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    ))}
                   </div>
                 </div>
-              ))}
+              </div>
             </div>
+
+
+
+
           </div>
         </section>
 
@@ -241,10 +337,10 @@ export default function WildlifeSafariPage() {
           </div>
         </section>
       </div>
-      <BookingModal 
-        isOpen={isBookingOpen} 
-        onClose={() => setBookingOpen(false)} 
-        safariPackage={selectedPackage} 
+      <BookingModal
+        isOpen={isBookingOpen}
+        onClose={() => setBookingOpen(false)}
+        safariPackage={selectedPackage}
       />
     </>
   );

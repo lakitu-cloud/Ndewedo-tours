@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Photography Safaris - Ndewedo Tours',
+  title: 'Photography Safaris - Ndewedo Tours & Adventure',
   description: 'Capture stunning wildlife moments on our specialized photography safari tours.',
 }
 

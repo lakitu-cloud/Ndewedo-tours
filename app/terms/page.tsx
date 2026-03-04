@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import { HeroSection } from '@/components/HeroSection'
 
 export const metadata: Metadata = {
-  title: 'Terms & Conditions - Ndewedo Tours',
-  description: 'Terms and conditions for booking with Ndewedo Tours.',
+  title: 'Terms & Conditions - Ndewedo Tours & Adventure',
+  description: 'Terms and conditions for booking with Ndewedo Tours & Adventure.',
 }
 
 export default function TermsPage() {
@@ -20,7 +20,7 @@ export default function TermsPage() {
           <div>
             <h2 className="text-[28px] font-semibold text-[#333333] mb-4">Booking Terms</h2>
             <p>
-              By booking with Ndewedo Tours, you agree to these terms and conditions. All bookings are subject to availability and confirmation. A deposit is required to secure your reservation, with the balance due as specified in your booking confirmation.
+              By booking with Ndewedo Tours & Adventure, you agree to these terms and conditions. All bookings are subject to availability and confirmation. A deposit is required to secure your reservation, with the balance due as specified in your booking confirmation.
             </p>
           </div>
 
@@ -46,7 +46,7 @@ export default function TermsPage() {
           <div>
             <h2 className="text-[28px] font-semibold text-[#333333] mb-4">Travel Documents</h2>
             <p>
-              You are responsible for ensuring you have valid passports, visas, and health documentation. Ndewedo Tours will provide guidance but cannot be held liable for documentation issues.
+              You are responsible for ensuring you have valid passports, visas, and health documentation. Ndewedo Tours & Adventure will provide guidance but cannot be held liable for documentation issues.
             </p>
           </div>
 
@@ -60,7 +60,7 @@ export default function TermsPage() {
           <div>
             <h2 className="text-[28px] font-semibold text-[#333333] mb-4">Liability</h2>
             <p>
-              While we take every precaution to ensure your safety, adventure travel involves inherent risks. Ndewedo Tours acts as an agent and is not liable for injuries, losses, or damages incurred during your trip.
+              While we take every precaution to ensure your safety, adventure travel involves inherent risks. Ndewedo Tours & Adventure acts as an agent and is not liable for injuries, losses, or damages incurred during your trip.
             </p>
           </div>
 

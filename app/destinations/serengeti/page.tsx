@@ -4,7 +4,7 @@ import { ImageWithFallback } from '@/components/figma/ImageWithFallback'
 import { MapPin, ArrowRight, Clock, Check, Calendar, Info } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Serengeti National Park Safari | Ndewedo Tours',
+  title: 'Serengeti National Park Safari | Ndewedo Tours & Adventure',
   description: 'Explore Serengeti National Park - home to the Great Migration, Big Five wildlife, and endless plains. Plan your Serengeti safari adventure.',
 }
 

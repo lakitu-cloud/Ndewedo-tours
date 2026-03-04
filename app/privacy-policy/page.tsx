@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import { HeroSection } from '@/components/HeroSection'
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy - Ndewedo Tours',
-  description: 'Ndewedo Tours privacy policy and data protection information.',
+  title: 'Privacy Policy - Ndewedo Tours & Adventure',
+  description: 'Ndewedo Tours & Adventure privacy policy and data protection information.',
 }
 
 export default function PrivacyPolicyPage() {
@@ -20,7 +20,7 @@ export default function PrivacyPolicyPage() {
           <div>
             <h2 className="text-[28px] font-semibold text-[#333333] mb-4">Introduction</h2>
             <p>
-              At Ndewedo Tours, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, and safeguard your data when you use our services.
+              At Ndewedo Tours & Adventure, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, and safeguard your data when you use our services.
             </p>
           </div>
 

@@ -4,7 +4,7 @@ import { ImageWithFallback } from '@/components/figma/ImageWithFallback'
 import { MapPin, ArrowRight, Calendar, Check } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Rwanda Gorilla Trekking Tours | Ndewedo Tours',
+  title: 'Rwanda Gorilla Trekking Tours | Ndewedo Tours & Adventure',
   description: 'Discover Rwanda - Land of a Thousand Hills. Experience mountain gorilla trekking, chimpanzees, and stunning landscapes.',
 }
 

@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { HeroSection } from '@/components/HeroSection'
 
 export const metadata: Metadata = {
-  title: 'Cultural Tours - Ndewedo Tours | Experience Authentic Tanzania Culture',
+  title: 'Cultural Tours - Ndewedo Tours & Adventure | Experience Authentic Tanzania Culture',
   description: 'Discover authentic Tanzanian culture with visits to Maasai tribes, traditional coffee farms, banana wine tastings, and ancient cave explorations.',
 }
 

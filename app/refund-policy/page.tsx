@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import { HeroSection } from '@/components/HeroSection'
 
 export const metadata: Metadata = {
-  title: 'Refund Policy - Ndewedo Tours',
-  description: 'Refund policy and cancellation terms for Ndewedo Tours.',
+  title: 'Refund Policy - Ndewedo Tours & Adventure',
+  description: 'Refund policy and cancellation terms for Ndewedo Tours & Adventure.',
 }
 
 export default function RefundPolicyPage() {
@@ -20,7 +20,7 @@ export default function RefundPolicyPage() {
           <div>
             <h2 className="text-[28px] font-semibold text-[#333333] mb-4">Cancellation & Refund Policy</h2>
             <p>
-              At Ndewedo Tours, we understand that plans can change. Our refund policy is designed to be fair to both our clients and our business operations.
+              At Ndewedo Tours & Adventure, we understand that plans can change. Our refund policy is designed to be fair to both our clients and our business operations.
             </p>
           </div>
 

@@ -4,7 +4,7 @@ import { Heart, Users, GraduationCap, TreePine, ArrowRight } from 'lucide-react'
 import { HeroSection } from '@/components/HeroSection'
 
 export const metadata: Metadata = {
-  title: 'Volunteer Programs - Ndewedo Tours | Make a Difference in Tanzania',
+  title: 'Volunteer Programs - Ndewedo Tours & Adventure | Make a Difference in Tanzania',
   description: 'Join our volunteer programs in Tanzania. Work in education, healthcare, conservation, and community development projects.',
 }
 
